@@ -1,15 +1,15 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.2",
   "date": "2026-12-07",
-  "title": "Exact-style captions, Hindi + English mix, 4K export and a 3-track timeline",
+  "title": "Styles exactly like their preview · Auto words/lines · new update server",
   "notes": [
-    "Multi-line caption styles (keyword lines, stacks) now appear on the timeline exactly like their preview",
-    "Exported video looks exactly like the preview (same caption engine)",
-    "Export: Source, 720p, 1080p, 2K, 4K · 24–60 fps · 3 quality levels",
-    "Timeline with caption, video thumbnail and audio waveform tracks",
-    "Hindi: no more captions stopping midway; new Hindi + English mix script",
-    "Lifetime licence ($20) and CaptionKit Pro subscription both supported",
-    "Compact Set Up panel"
+    "Words / caption and Lines have an Auto option — 2–3 line keyword and stack styles come out exactly like their preview",
+    "Lines 1, 2, 3 or 4 for plain styles",
+    "Caption size follows each style, like the CaptionKit plugin",
+    "Export: Source, 720p, 1080p, 2K, 4K · 24–60 fps · exactly like the preview",
+    "Timeline with caption, video and audio tracks",
+    "Hindi + English mix; no more captions stopping midway",
+    "Updates now come from github.com/Motionsfly/CaptionKit-App"
   ],
   "message": "Download the new version from your Gumroad library, run the installer, then open CaptionKit again.",
   "critical": false,
@@ -17,14 +17,14 @@
     "page": "https://app.gumroad.com/library"
   },
   "web": {
-    "version": "1.2.0",
+    "version": "1.2.2",
     "date": "2026-12-07",
-    "title": "CaptionKit Web 1.2 — phone layout, 4K export",
+    "title": "CaptionKit Web 1.2.2",
     "notes": [
-      "New phone layout like Instagram Edits",
-      "Export resolution, frame rate and quality",
-      "Timeline with video and audio tracks",
-      "Hindi + English mix captions"
+      "Phone layout: progress ring next to Settings while captions are generated",
+      "Settings, licence, Text to Speech and all dialogs sized for phones",
+      "Styles exactly like their preview (Auto words / lines)",
+      "Timeline with video and audio tracks"
     ],
     "critical": false
   }
