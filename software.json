@@ -1,15 +1,21 @@
 {
-  "version": "1.2.0",
-  "date": "2026-12-07",
-  "title": "Exact-style captions, Hindi + English mix, 4K export and a 3-track timeline",
+  "version": "1.3.1",
+  "date": "2026-12-08",
+  "title": "Set Up changes stay on one style · zoom to the mouse · size slider fix",
   "notes": [
-    "Multi-line caption styles (keyword lines, stacks) now appear on the timeline exactly like their preview",
-    "Exported video looks exactly like the preview (same caption engine)",
-    "Export: Source, 720p, 1080p, 2K, 4K · 24–60 fps · 3 quality levels",
-    "Timeline with caption, video thumbnail and audio waveform tracks",
-    "Hindi: no more captions stopping midway; new Hindi + English mix script",
-    "Lifetime licence ($20) and CaptionKit Pro subscription both supported",
-    "Compact Set Up panel"
+    "Set Up changes now apply only to the selected caption style — every other style keeps its own look",
+    "Reset button next to Customize Text puts the style back to its original look",
+    "Preview zooms towards the mouse pointer; hold Space (or the middle mouse button) and drag to move it",
+    "Font size slider always changes the size of the whole style",
+    "Set Up: change each caption line on its own — position, size, letter case, colour, gradient (linear / radial), drop shadow and glow",
+    "Save your look as a new caption style (Style → Custom); right-click to delete it",
+    "Searchable font and spoken-language lists",
+    "Focus view button: only the video and the player",
+    "Progress ring next to Open while captions are generated",
+    "Saved projects now show under Open → Recent projects and reopen properly",
+    "Gemini no longer stops with “busy”: it picks the best model your key has and skips busy ones",
+    "Marathi captions in Devanagari with every engine; Sarvam text-to-speech updated to Bulbul v3",
+    "30 new styles — every style tab now has 6 or more"
   ],
   "message": "Download the new version from your Gumroad library, run the installer, then open CaptionKit again.",
   "critical": false,
@@ -17,14 +23,17 @@
     "page": "https://app.gumroad.com/library"
   },
   "web": {
-    "version": "1.2.0",
-    "date": "2026-12-07",
-    "title": "CaptionKit Web 1.2 — phone layout, 4K export",
+    "version": "1.3.1",
+    "date": "2026-12-08",
+    "title": "CaptionKit Web 1.3.1",
     "notes": [
-      "New phone layout like Instagram Edits",
-      "Export resolution, frame rate and quality",
-      "Timeline with video and audio tracks",
-      "Hindi + English mix captions"
+      "Set Up changes stay on the selected style · reset button",
+      "Zoom to the mouse pointer, Space + drag to move the preview",
+      "Font size slider fix",
+      "Per-line caption layout, case, colour, gradient, shadow and glow",
+      "Save your own caption styles",
+      "Projects saved in the browser and listed under Open",
+      "Gemini busy error fixed · Marathi in Devanagari · Sarvam voices updated"
     ],
     "critical": false
   }
