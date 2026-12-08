@@ -1,21 +1,19 @@
 {
-  "version": "1.3.1",
+  "version": "1.3.2",
   "date": "2026-12-08",
-  "title": "Set Up changes stay on one style · zoom to the mouse · size slider fix",
+  "title": "Font per line, smoother phones, real-reel showcase",
   "notes": [
+    "Font per line: give every caption line its own font (Set Up → Font per line)",
+    "Phone layout: drag the sheet bar to resize each tool, bigger buttons, progress ring for every task, smoother",
+    "Faster and lighter: style previews and the caption are no longer re-measured every frame",
+    "Desktop Software Lifetime ($40) and Website Lifetime ($20) keys are recognised",
     "Set Up changes now apply only to the selected caption style — every other style keeps its own look",
     "Reset button next to Customize Text puts the style back to its original look",
     "Preview zooms towards the mouse pointer; hold Space (or the middle mouse button) and drag to move it",
     "Font size slider always changes the size of the whole style",
-    "Set Up: change each caption line on its own — position, size, letter case, colour, gradient (linear / radial), drop shadow and glow",
     "Save your look as a new caption style (Style → Custom); right-click to delete it",
-    "Searchable font and spoken-language lists",
-    "Focus view button: only the video and the player",
-    "Progress ring next to Open while captions are generated",
-    "Saved projects now show under Open → Recent projects and reopen properly",
     "Gemini no longer stops with “busy”: it picks the best model your key has and skips busy ones",
-    "Marathi captions in Devanagari with every engine; Sarvam text-to-speech updated to Bulbul v3",
-    "30 new styles — every style tab now has 6 or more"
+    "Marathi captions in Devanagari with every engine; Sarvam text-to-speech updated to Bulbul v3"
   ],
   "message": "Download the new version from your Gumroad library, run the installer, then open CaptionKit again.",
   "critical": false,
@@ -23,17 +21,18 @@
     "page": "https://app.gumroad.com/library"
   },
   "web": {
-    "version": "1.3.1",
+    "version": "1.3.2",
     "date": "2026-12-08",
-    "title": "CaptionKit Web 1.3.1",
+    "title": "CaptionKit Web 1.3.2",
     "notes": [
+      "Font per line",
+      "Phone: resizable tool sheets, bigger buttons, progress ring for every task",
+      "Smoother on phones and slower computers",
       "Set Up changes stay on the selected style · reset button",
       "Zoom to the mouse pointer, Space + drag to move the preview",
       "Font size slider fix",
       "Per-line caption layout, case, colour, gradient, shadow and glow",
-      "Save your own caption styles",
-      "Projects saved in the browser and listed under Open",
-      "Gemini busy error fixed · Marathi in Devanagari · Sarvam voices updated"
+      "Save your own caption styles"
     ],
     "critical": false
   }
