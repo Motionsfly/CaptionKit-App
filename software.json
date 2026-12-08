@@ -1,8 +1,12 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "date": "2026-12-08",
-  "title": "Per-line caption design, saved styles, faster Gemini and Marathi fix",
+  "title": "Set Up changes stay on one style · zoom to the mouse · size slider fix",
   "notes": [
+    "Set Up changes now apply only to the selected caption style — every other style keeps its own look",
+    "Reset button next to Customize Text puts the style back to its original look",
+    "Preview zooms towards the mouse pointer; hold Space (or the middle mouse button) and drag to move it",
+    "Font size slider always changes the size of the whole style",
     "Set Up: change each caption line on its own — position, size, letter case, colour, gradient (linear / radial), drop shadow and glow",
     "Save your look as a new caption style (Style → Custom); right-click to delete it",
     "Searchable font and spoken-language lists",
@@ -19,10 +23,13 @@
     "page": "https://app.gumroad.com/library"
   },
   "web": {
-    "version": "1.3.0",
+    "version": "1.3.1",
     "date": "2026-12-08",
-    "title": "CaptionKit Web 1.3.0",
+    "title": "CaptionKit Web 1.3.1",
     "notes": [
+      "Set Up changes stay on the selected style · reset button",
+      "Zoom to the mouse pointer, Space + drag to move the preview",
+      "Font size slider fix",
       "Per-line caption layout, case, colour, gradient, shadow and glow",
       "Save your own caption styles",
       "Projects saved in the browser and listed under Open",
