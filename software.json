@@ -1,15 +1,17 @@
 {
-  "version": "1.2.2",
-  "date": "2026-12-07",
-  "title": "Styles exactly like their preview · Auto words/lines · new update server",
+  "version": "1.3.0",
+  "date": "2026-12-08",
+  "title": "Per-line caption design, saved styles, faster Gemini and Marathi fix",
   "notes": [
-    "Words / caption and Lines have an Auto option — 2–3 line keyword and stack styles come out exactly like their preview",
-    "Lines 1, 2, 3 or 4 for plain styles",
-    "Caption size follows each style, like the CaptionKit plugin",
-    "Export: Source, 720p, 1080p, 2K, 4K · 24–60 fps · exactly like the preview",
-    "Timeline with caption, video and audio tracks",
-    "Hindi + English mix; no more captions stopping midway",
-    "Updates now come from github.com/Motionsfly/CaptionKit-App"
+    "Set Up: change each caption line on its own — position, size, letter case, colour, gradient (linear / radial), drop shadow and glow",
+    "Save your look as a new caption style (Style → Custom); right-click to delete it",
+    "Searchable font and spoken-language lists",
+    "Focus view button: only the video and the player",
+    "Progress ring next to Open while captions are generated",
+    "Saved projects now show under Open → Recent projects and reopen properly",
+    "Gemini no longer stops with “busy”: it picks the best model your key has and skips busy ones",
+    "Marathi captions in Devanagari with every engine; Sarvam text-to-speech updated to Bulbul v3",
+    "30 new styles — every style tab now has 6 or more"
   ],
   "message": "Download the new version from your Gumroad library, run the installer, then open CaptionKit again.",
   "critical": false,
@@ -17,14 +19,14 @@
     "page": "https://app.gumroad.com/library"
   },
   "web": {
-    "version": "1.2.2",
-    "date": "2026-12-07",
-    "title": "CaptionKit Web 1.2.2",
+    "version": "1.3.0",
+    "date": "2026-12-08",
+    "title": "CaptionKit Web 1.3.0",
     "notes": [
-      "Phone layout: progress ring next to Settings while captions are generated",
-      "Settings, licence, Text to Speech and all dialogs sized for phones",
-      "Styles exactly like their preview (Auto words / lines)",
-      "Timeline with video and audio tracks"
+      "Per-line caption layout, case, colour, gradient, shadow and glow",
+      "Save your own caption styles",
+      "Projects saved in the browser and listed under Open",
+      "Gemini busy error fixed · Marathi in Devanagari · Sarvam voices updated"
     ],
     "critical": false
   }
