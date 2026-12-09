@@ -1,8 +1,11 @@
 {
   "version": "1.3.2",
-  "date": "2026-12-08",
-  "title": "Font per line, smoother phones, real-reel showcase",
+  "date": "2026-12-09",
+  "title": "Animation per line, saved styles fixed, phone live preview",
   "notes": [
+    "Set Up → Animation: give the whole caption or each line its own entrance — 23 animation styles, by word, letter or whole line, with speed and strength",
+    "Saved caption styles (Style → Custom) now always appear and play animated; save as many as you like",
+    "The Save window plays the caption so you see the animation you are saving",
     "Font per line: give every caption line its own font (Set Up → Font per line)",
     "Phone layout: drag the sheet bar to resize each tool, bigger buttons, progress ring for every task, smoother",
     "Faster and lighter: style previews and the caption are no longer re-measured every frame",
@@ -11,7 +14,6 @@
     "Reset button next to Customize Text puts the style back to its original look",
     "Preview zooms towards the mouse pointer; hold Space (or the middle mouse button) and drag to move it",
     "Font size slider always changes the size of the whole style",
-    "Save your look as a new caption style (Style → Custom); right-click to delete it",
     "Gemini no longer stops with “busy”: it picks the best model your key has and skips busy ones",
     "Marathi captions in Devanagari with every engine; Sarvam text-to-speech updated to Bulbul v3"
   ],
@@ -22,9 +24,12 @@
   },
   "web": {
     "version": "1.3.2",
-    "date": "2026-12-08",
-    "title": "CaptionKit Web 1.3.2",
+    "date": "2026-12-09",
+    "title": "CaptionKit Web 1.3.2 — animation update",
     "notes": [
+      "Set Up → Animation: 23 entrance animations for the whole caption or each line",
+      "Saved caption styles fixed — they show in Style → Custom and play animated",
+      "Phone: live style preview in Set Up (switch it on or off), full-screen reel preview, two-finger timeline zoom, dropdowns stay open, Voice tab scrolls",
       "Font per line",
       "Phone: resizable tool sheets, bigger buttons, progress ring for every task",
       "Smoother on phones and slower computers",
